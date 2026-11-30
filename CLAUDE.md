@@ -10,7 +10,9 @@ The owner is not a developer. Explain everything in plain, simple English.
 - Before any design or content work, follow the Taste Skill (design-taste-frontend), the ui-ux-pro-max skill and the design-motion-principles skill for all animation.
 - Never invent reviews, prices, awards, statistics or client names.
 - Brand name: The HiNoterBook ("Your In-person AI NoteTaker"); gift: HiNoter Earpods (approved by the owner).
-- RRP R7 499 once-off. Maximum discount 10% (scratch card) makes it R6 749. Free earpods worth R999 with every pre-order. Prices in Rand, written like R7 499.
+- Prices are in US dollars (owner's decision): RRP $450 once-off. Maximum discount 10% (scratch card) makes it $405 (saving $45). Free HiNoter Earpods with every pre-order; no value is shown.
+- In the box: the folio with its built-in AI listening device and an "enhanced power backup supply" that keeps the device always on for about a week (never call it a power bank).
+- Pages: Home, Product, How it works, Features, Pricing, FAQ, Pre-order, Contact, Privacy, Terms. The Integrations page was removed.
 - No floating WhatsApp button (the owner asked for it to be removed). WhatsApp links use https://wa.me/27XXXXXXXXX format.
 - Keep the Privacy Policy page (POPIA).
 - Correct at 390px, 768px and 1440px. No sideways scrolling. WCAG AA contrast. Respect prefers-reduced-motion.
