@@ -12,7 +12,9 @@ The owner is not a developer. Explain everything in plain, simple English.
 - Brand name: The HiNoterBook ("Your In-person AI NoteTaker"); gift: HiNoter Earpods (approved by the owner).
 - Prices are in US dollars (owner's decision): RRP $450 once-off. Maximum discount 10% (scratch card) makes it $405 (saving $45). Free HiNoter Earpods with every pre-order; no value is shown.
 - In the box: the folio with its built-in AI listening device and an "enhanced power backup supply" that keeps the device always on for about a week (never call it a power bank).
-- Pages: Home, Product, How it works, Features, Pricing, FAQ, Pre-order, Contact, Privacy, Terms. The Integrations page was removed.
+- Pages: Home, Product, How it works, Features, Pricing, FAQ, Pre-order, Contact, Privacy, Terms. The Integrations page was removed (it redirects to /features).
+- Domain: https://thehinoterbook.com (no www). Clean page addresses (/features, not features.html); internal links are rewritten by `linkify()` in `_src/build.py`. `vercel.json` holds clean URLs, redirects, security headers and noindex for *.vercel.app.
+- SEO: keep every title 50–60 and description 140–160 characters and unique (`SEO` in `_src/content.py`), one H1 per page with its primary keyword (see SEO.md keyword map), FAQPage markup only where those FAQs are shown, no review or rating markup unless real reviews are on the site. When a page is added or renamed, add it to the sitemap list, `llms.txt`, a share image in `assets/og/`, and a 301 redirect for any old address.
 - No floating WhatsApp button (the owner asked for it to be removed). WhatsApp links use https://wa.me/27XXXXXXXXX format.
 - Keep the Privacy Policy page (POPIA).
 - Correct at 390px, 768px and 1440px. No sideways scrolling. WCAG AA contrast. Respect prefers-reduced-motion.

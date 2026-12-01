@@ -41,7 +41,8 @@ Until those are filled in, pre-orders and questions cannot reach the team.
 
 ## Search (SEO)
 
-- Live address: **https://hinoterbook.co.za** (set as `DOMAIN` in `_src/content.py`). Every page points Google to this address.
-- Each page's search title and description live in the `SEO` list in `_src/content.py`.
-- Built in: structured data for the business, product (price, pre-order), FAQ, video and breadcrumbs; `sitemap.xml` (with images), `robots.txt`, `site.webmanifest` and `llms.txt` (a plain summary for AI assistants).
-- After the domain is live: add it to Google Search Console and Bing Webmaster Tools, verify with a DNS record, and submit `https://hinoterbook.co.za/sitemap.xml`.
+- Live address: **https://thehinoterbook.com** (set as `DOMAIN` in `_src/content.py`). Every page points Google to this address. Page addresses are clean: `/features`, `/pricing`, `/pre-order` (Vercel `cleanUrls` in `vercel.json`).
+- Each page's search title (50–60 characters) and description (140–160 characters) live in the `SEO` list in `_src/content.py`.
+- `vercel.json` sends www and the old hinoterbook.co.za addresses to https://thehinoterbook.com, hides *.vercel.app preview addresses from Google, and adds security headers.
+- Share images: one per page in `assets/og/` (1200×630).
+- Full details, the keyword map and the owner's checklist are in **SEO.md**.
